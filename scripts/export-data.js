@@ -17,6 +17,11 @@ require(unicodePackage).Block.forEach(function(block) {
 	}
 });
 
+// Include marks outside the Combining blocks, e.g. U+0489 in Cyrillic.
+combiningMarks.add(
+	require(unicodePackage + '/Binary_Property/Grapheme_Extend/code-points.js')
+);
+
 // All code points except those that map to combining marks
 var allExceptCombiningMarks = regenerate()
 	.addRange(0x000000, 0x10FFFF)
