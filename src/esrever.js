@@ -17,7 +17,7 @@
 
 	/*--------------------------------------------------------------------------*/
 
-	var regexSymbolWithCombiningMarks = /(<%= allExceptCombiningMarks %>)(<%= combiningMarks %>+)/g;
+	var regexSymbolWithCombiningMarks = /(<%= allExceptCombiningMarks %>)((?:<%= combiningMarks %>)+)/g;
 	var regexSurrogatePair = /([\uD800-\uDBFF])([\uDC00-\uDFFF])/g;
 
 	var reverse = function(string) {

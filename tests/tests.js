@@ -54,6 +54,16 @@
 			'expected': 'anan\u0303am'
 		},
 		{
+			'description': 'Combining Cyrillic millions sign',
+			'input': 'te\u0489st',
+			'expected': 'tse\u0489t'
+		},
+		{
+			'description': 'Astral and BMP combining marks on the same base',
+			'input': 'aX\uD800\uDDFD\u0303b',
+			'expected': 'bX\uD800\uDDFD\u0303a'
+		},
+		{
 			'description': 'Multiple combining marks',
 			'input': 'foo\u0303\u035C\u035D\u035Ebar',
 			'expected': 'rabo\u0303\u035C\u035D\u035Eof'
